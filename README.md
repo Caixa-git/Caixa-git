@@ -47,9 +47,9 @@ Phase 1 — Research       Phase 2 — Validate      Phase 3 — Build        Ph
 
 | Project | Status | Stack |
 |:--------|:------:|:------|
+| ⚗️ **[alchemy](https://github.com/Caixa-git/alchemy)** — C99 AI Agent Framework | ✅ v1.0.0 | C99/OpenSSL · 76KB · 14 modules · 11K LOC |
 | 🃏 **Blog Card Design System** | ✅ v1.0.0 | HTML/CSS · Columbus/Oculus/Picasso pipeline |
 | 🎯 **ALCHEMY Portfolio Page** | ✅ v1.0.0 | HTML/CSS · Dark theme · 13 skills showcase |
-| 🏗️ **Blog Card Design System** | ✅ v1.0.0 | HTML/CSS · Stripe/Linear/Vercel inspired |
 | ⏸️ **i-need-a-remote** | ⏸️ Paused at Cycle 02b | Python · Job scoring engine |
 | 🟡 **i-need-a-client** | 🟡 SHRINK_TO_CRAFT | Graham Pressure Test complete |
 
