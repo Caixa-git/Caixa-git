@@ -2,6 +2,11 @@
 <!-- ALCHEMY Private AI Operation System -->
 <!-- Columbus: GitHub README patterns research | Oculus: screenshot verification | Picasso: design review -->
 
+> 👋 **위진수** | C++ Windows 보안 개발자 8년차 | OpenSSL · PKCS#11 · 리버스 엔지니어링
+> 포트폴리오: [caixa-git.github.io/portfolio](https://caixa-git.github.io/portfolio/) · [github.com/Caixa-git/checkmal](https://github.com/Caixa-git/checkmal)
+
+<br/>
+
 <div align="center">
   <img src="https://img.shields.io/badge/ALCHEMY-v2.0.0-6366f1?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTIgMkw0IDh2OGw4IDYgOC02VjhsLTgtNnoiIGZpbGw9IiM2MzY2ZjEiLz48L3N2Zz4=" alt="ALCHEMY"/>
   <br/>
